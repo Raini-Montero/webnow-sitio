@@ -14,7 +14,7 @@ import WhatsAppWidget from './components/WhatsAppWidget.jsx'
 import Footer from './components/Footer.jsx'
 
 export default function App() {
-  // Plan elegido en "Solicitar plan"; preselecciona el servicio en el formulario
+  // Plan elegido en "Cotizar plan"; preselecciona el servicio en el formulario
   const [selectedService, setSelectedService] = useState('')
 
   function handleSelectPlan(plan) {

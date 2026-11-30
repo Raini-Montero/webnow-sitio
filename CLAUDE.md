@@ -28,7 +28,7 @@ Todo el contenido y la comunicación con la dueña del proyecto es en **español
 - **Franjas moradas**: la clase `band` aplica la paleta morada también en tema claro (hero, banda "a medida", marketing, footer).
 - **Color principal**: morado del logo `#7b42f5`. Naranja (`tertiary-container`) para botones de acción secundarios.
 - **Botones que preseleccionan el servicio del formulario**: `handleSelectPlan` en `App.jsx`
-  ("Solicitar plan" → el plan, "Hablemos de tu proyecto" → Desarrollo web a medida, "Evaluar estrategia" → Marketing Digital).
+  ("Cotizar plan" → el plan, "Hablemos de tu proyecto" → Desarrollo web a medida, "Evaluar estrategia" → Marketing Digital).
   El campo "Servicio de interés" es opcional.
 - **Carruseles en móvil** (proceso y proyectos): hook compartido `src/lib/useCarousel.js` (arrastre + avance automático).
 - **Capturas que se deslizan al hover** (sitios web y feeds): componente `ScrollingShot` en `Portfolio.jsx`.

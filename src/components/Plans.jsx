@@ -79,7 +79,7 @@ function PlanCard({ plan, onSelect }) {
           onClick={() => onSelect(plan.name)}
           type="button"
         >
-          Solicitar plan
+          Cotizar plan
         </button>
       </div>
     </div>
